@@ -53,3 +53,5 @@ This portfolio edition runs entirely in your browser with fictional, in-memory s
 The standalone demo is in `docs/`. GitHub Pages publishes from **main /docs**. Application master folders are maintained separately and are not modified by this demo.
 
 To run locally, serve `docs/` with any static HTTP server, for example `python -m http.server 8080 --directory docs`, then open `http://localhost:8080/`.
+
+A root `index.html` also forwards visitors to the demo when Pages is configured to publish from main / (root).
