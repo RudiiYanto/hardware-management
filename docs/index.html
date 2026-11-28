@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111525">
+  <meta name="description" content="Explore Rudi Yanto's interactive email, hardware management, label printing, and material refill demos. Sample data only.">
+  <title>Hardware Management Demo — Rudi Yanto</title>
+  <link rel="stylesheet" href="demo.css">
+  <script type="module" src="demo.js"></script>
+</head>
+<body data-default-app="hardware">
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <header class="site-header"><a href="https://rudiiyanto.github.io/portofolio/#work" class="back-link">← BACK TO PORTFOLIO</a><a class="signature" href="https://rudiiyanto.github.io/portofolio/#about">RY<span> / INTERACTIVE WORKSPACE</span></a><button id="reset-demo" class="quiet">Reset this demo ↻</button></header>
+  <nav class="app-switcher" aria-label="Choose a project demo"><a href="https://rudiiyanto.github.io/email/" data-app="email"><span>01</span>Email</a><a href="https://rudiiyanto.github.io/hardware-management/" data-app="hardware"><span>02</span>Hardware Management</a><a href="https://rudiiyanto.github.io/print-label-system/" data-app="labels"><span>03</span>Label System</a><a href="https://rudiiyanto.github.io/reffil-automation/" data-app="refill"><span>04</span>Material Refill</a></nav>
+  <div class="intro"><div><p class="eyebrow" id="app-kicker">EMAIL &amp; COMMUNICATION</p><h1 id="app-title">Hardware Management<span>.</span></h1><p id="app-description">A calmer way to keep the conversation moving.</p></div><div class="demo-badge"><i></i> INTERACTIVE DEMO <small>Sample data · Runs in your browser</small></div></div>
+  <main id="workspace" tabindex="-1"></main>
+  <p class="demo-disclosure" id="demo-disclosure">This is a portfolio demonstration using fictional data.</p>
+  <footer><span>DESIGNED &amp; DEVELOPED BY RUDI YANTO</span><a href="https://rudiiyanto.github.io/portofolio/#contact">LET'S BUILD SOMETHING USEFUL ↗</a></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="editor" aria-labelledby="editor-title"><div class="editor-head"><h2 id="editor-title">Compose a message</h2><button id="close-editor" class="icon-button" aria-label="Close dialog">×</button></div><div id="editor-body"></div></dialog>
+</body>
+</html>

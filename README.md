@@ -42,4 +42,14 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 "# Hardware-Management" 
 "# Hardware-Management" 
-"# Hardware-Management" 
+"# Hardware-Management"
+
+## Interactive browser demo
+
+[Open Hardware Management](https://rudiiyanto.github.io/hardware-management/)
+
+This portfolio edition runs entirely in your browser with fictional, in-memory sample data. No installation, login, database, or production service is required. Changes reset when you refresh the page or select **Reset this demo**. Email sending is simulated; label printing uses the browser print dialog; material processing uses a simplified CSV workflow.
+
+The standalone demo is in `docs/`. GitHub Pages publishes from **main /docs**. Application master folders are maintained separately and are not modified by this demo.
+
+To run locally, serve `docs/` with any static HTTP server, for example `python -m http.server 8080 --directory docs`, then open `http://localhost:8080/`.
